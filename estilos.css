@@ -1,0 +1,151 @@
+body {
+    background-color: #f3f5f1;
+    color: #1d2c25;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 0;
+}
+
+header {
+    background-color: #142b23;
+    color: white;
+}
+
+nav {
+    padding: 24px;
+}
+
+.marca {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.menu {
+    margin-top: 16px;
+}
+
+.menu a {
+    color: #e5eee7;
+    margin-right: 24px;
+    text-decoration: none;
+}
+
+.destaque {
+    padding: 32px 24px 48px;
+}
+
+.apresentacao {
+    max-width: 520px;
+}
+
+.etiqueta {
+    color: #629b6a;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+header .etiqueta {
+    color: #a8d5a2;
+}
+
+h1 {
+    font-size: 54px;
+    line-height: 1.05;
+    margin: 18px 0;
+}
+
+.resumo {
+    color: #d5e1d8;
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 480px;
+}
+.foto-principal {
+    max-width: 510px;
+}
+
+.foto-principal img {
+    width: 100%;
+}
+.secao, .galeria {
+    padding: 24px;
+}
+
+h2 {
+    color: #1d3d2f;
+    font-size: 32px;
+    margin: 10px 0 18px;
+}
+
+.texto-secao {
+    color: #66736a;
+    line-height: 1.8;
+    max-width: 760px;
+}
+
+.cartoes {
+    margin-top: 28px;
+}
+
+.cartao {
+    background-color: white;
+    border: 1px solid #dce5dc;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+
+.numero {
+    color: #629b6a;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+h3 {
+    color: #1d3d2f;
+    font-size: 21px;
+}
+
+.cartao p {
+    color: #66736a;
+    line-height: 1.7;
+}
+
+#cuidados ul {
+    color: #536157;
+    line-height: 2;
+}
+
+.foto-secundaria {
+    max-width: 430px;
+}
+
+.foto-secundaria img, .galeria img {
+    width: 100%;
+}
+
+.galeria img {
+    margin-top: 15px;
+    max-width: 720px;
+}
+
+footer {
+    background-color: #142b23;
+    color: #e5eee7;
+    padding: 24px;
+    text-align: center;
+}
+
+.marca-rodape {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.rodape-final {
+    color: #9eafa3;
+    font-size: 13px;
+}
